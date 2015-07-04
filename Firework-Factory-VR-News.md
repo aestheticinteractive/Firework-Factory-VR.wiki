@@ -1,3 +1,11 @@
+### [Video: Software maker develops virtual reality fireworks app](http://www.grbj.com/articles/82782-video-software-maker-develops-virtual-reality-fireworks-app)
+
+**Mike Nichols** / Grand Rapids Business Journal / July 3, 2015
+
+>  A software maker has developed a virtual reality experience for creating, controlling and watching fireworks. The app is called Firework Factory VR, and it comes from Aesthetic Interactive in Grand Rapids.
+
+> The app allows users to build and customize fireworks, as well as watch them from multiple angles through a virtual environment.
+
 ---
 ### [Firework Factory VR: Touch the Show this Fourth of July](http://blog.leapmotion.com/firework-factory-vr-touch-show-fourth-july)
 
@@ -11,7 +19,7 @@
 ---
 ### [New To VR: Make Celebrations Go With a Virtual Bang In Firework Factory VR](http://vrfocus.com/archives/17974/new-to-vr-make-celebrations-go-with-a-virtual-bang-in-firework-factory-vr)
 
-**VRFocus** / Article / June 27, 2015
+**Kevin Eva** / VRFocus / June 27, 2015
 
 > Using [hand tracking] is important for the experience according to creator Zach Kinstner, “The most immersive and natural VR experiences will avoid using traditional input devices. With Firework Factory VR, your hands are the input device, and you interact with these wonderful, reactive holographic menu panels. It’s such a powerful feeling to reach out and control time itself — slow, stop, or even reverse it — all while these glowing fireworks streak past you.”
 
