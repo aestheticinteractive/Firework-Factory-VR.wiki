@@ -1,3 +1,10 @@
+### [The 5 Best Ways to Watch a Virtual Reality Fireworks Show for Fourth of July](http://uploadvr.com/the-5-best-ways-to-watch-a-virtual-reality-fireworks-show-for-fourth-of-july)
+
+**Will Mason** / UploadVR / July 3, 2015
+
+> Using Leap Motion integration Fireworks Factory VR is a delight that will have you creating your own explosions for hours and even sharing them with your friends. Find out lots more about Fireworks Factory in this detailed post from Leap Motion’s blog.
+
+---
 ### [Video: Software maker develops virtual reality fireworks app](http://www.grbj.com/articles/82782-video-software-maker-develops-virtual-reality-fireworks-app)
 
 **Mike Nichols** / Grand Rapids Business Journal / July 3, 2015
@@ -33,6 +40,13 @@ Comments:
 
 - "When we look back in years to come and remember the pioneers of VR interface design, Aesthetic Interactive will surely be among them." -[James Corbett](https://plus.google.com/+JamesCorbett)
 
+
+---
+### [Firework Factory VR (Demo)](https://developer.leapmotion.com/gallery/firework-factory-vr-demo)
+
+**Aesthetic Interactive** / v1.0 Demo Release / June 24, 2015
+
+> In the Firework Factory, you can customize virtual fireworks, share your favorites, watch them explode from any angle, and even control time itself! Drift slowly amongst bullet-time fireworks passing by, get up-close-and-personal with the most explosive fireworks, view a slow zen-like firework implosion, or anywhere in-between.
 
 ---
 ### [Firework Factory VR (v0.1)](https://www.youtube.com/watch?v=Tm9E24aZPJc)
