@@ -1,3 +1,8 @@
+### [Oculus Share](https://share.oculus.com/app/firework-factory-vr)
+
+Demo Approved / July 17, 2015
+
+---
 ### [The 5 Best Ways to Watch a Virtual Reality Fireworks Show for Fourth of July](http://uploadvr.com/the-5-best-ways-to-watch-a-virtual-reality-fireworks-show-for-fourth-of-july)
 
 **Will Mason** / UploadVR / July 3, 2015
